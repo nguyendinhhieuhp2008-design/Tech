@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "futuretech:titanium_ingot"
+    },
+    "title": {
+      "translate": "advancement.futuretech.high_tech.title"
+    },
+    "description": {
+      "translate": "advancement.futuretech.high_tech.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "futuretech:titanium_ingot"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "futuretech:industrial_age"
+}

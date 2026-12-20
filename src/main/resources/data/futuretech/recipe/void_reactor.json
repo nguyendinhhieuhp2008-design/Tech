@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ESE",
+    "BFB",
+    "QCQ"
+  ],
+  "key": {
+    "E": {
+      "item": "minecraft:end_crystal"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    },
+    "B": {
+      "item": "minecraft:crying_obsidian"
+    },
+    "F": {
+      "item": "futuretech:fusion_reactor"
+    },
+    "Q": {
+      "item": "futuretech:quantum_battery"
+    },
+    "C": {
+      "item": "futuretech:quantum_cable"
+    }
+  },
+  "result": {
+    "id": "futuretech:void_reactor",
+    "count": 1
+  }
+}

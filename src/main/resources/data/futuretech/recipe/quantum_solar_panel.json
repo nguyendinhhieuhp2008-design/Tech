@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DSD",
+    "SBS",
+    "QSQ"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "S": {
+      "item": "futuretech:advanced_solar_panel"
+    },
+    "B": {
+      "item": "futuretech:quantum_battery"
+    },
+    "Q": {
+      "item": "futuretech:quantum_cable"
+    }
+  },
+  "result": {
+    "id": "futuretech:quantum_solar_panel",
+    "count": 1
+  }
+}

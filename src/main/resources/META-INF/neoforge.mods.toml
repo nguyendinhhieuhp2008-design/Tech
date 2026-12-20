@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="futuretech"
+version="1.0.0"
+displayName="Future Tech"
+description='''
+Mod cong nghe va dien nang nhe toi uu cho thiet bi di dong (Zalith Launcher 2).
+'''
+
+[[dependencies.futuretech]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.futuretech]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IPI",
+    "ABA",
+    "ICI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "A": {
+      "item": "minecraft:anvil"
+    },
+    "B": {
+      "item": "futuretech:basic_battery"
+    },
+    "C": {
+      "item": "futuretech:copper_cable"
+    }
+  },
+  "result": {
+    "id": "futuretech:compressor",
+    "count": 1
+  }
+}

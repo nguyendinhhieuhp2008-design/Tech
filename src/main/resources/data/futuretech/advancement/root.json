@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "futuretech:guide_book"
+    },
+    "title": {
+      "translate": "advancement.futuretech.root.title"
+    },
+    "description": {
+      "translate": "advancement.futuretech.root.desc"
+    },
+    "frame": "task",
+    "background": "minecraft:textures/block/iron_block.png",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:copper_ingot"
+          }
+        ]
+      }
+    }
+  }
+}

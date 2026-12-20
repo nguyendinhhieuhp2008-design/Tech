@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PIP",
+    "FCF",
+    "IRI"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:oak_planks"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    },
+    "C": {
+      "item": "minecraft:composter"
+    },
+    "R": {
+      "item": "futuretech:copper_cable"
+    }
+  },
+  "result": {
+    "id": "futuretech:bio_generator",
+    "count": 1
+  }
+}

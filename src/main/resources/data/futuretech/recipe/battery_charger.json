@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CGC",
+    "GBG",
+    "IRI"
+  ],
+  "key": {
+    "C": {
+      "item": "futuretech:copper_cable"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "B": {
+      "item": "futuretech:basic_battery"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone_block"
+    }
+  },
+  "result": {
+    "id": "futuretech:battery_charger",
+    "count": 1
+  }
+}

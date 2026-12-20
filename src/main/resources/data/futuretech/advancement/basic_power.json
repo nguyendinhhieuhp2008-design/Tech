@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "futuretech:basic_battery"
+    },
+    "title": {
+      "translate": "advancement.futuretech.basic_power.title"
+    },
+    "description": {
+      "translate": "advancement.futuretech.basic_power.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "futuretech:basic_battery"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "futuretech:root"
+}

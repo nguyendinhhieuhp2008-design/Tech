@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "futuretech:gold_dust"
+  },
+  "result": {
+    "id": "minecraft:gold_ingot"
+  },
+  "experience": 0.8,
+  "cookingtime": 200
+}

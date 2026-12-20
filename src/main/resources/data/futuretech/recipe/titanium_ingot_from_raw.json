@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "futuretech:raw_titanium"
+  },
+  "result": {
+    "id": "futuretech:titanium_ingot"
+  },
+  "experience": 0.8,
+  "cookingtime": 200
+}

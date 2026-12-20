@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "futuretech:crusher"
+    },
+    "title": {
+      "translate": "advancement.futuretech.industrial_age.title"
+    },
+    "description": {
+      "translate": "advancement.futuretech.industrial_age.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "futuretech:crusher"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "futuretech:basic_power"
+}

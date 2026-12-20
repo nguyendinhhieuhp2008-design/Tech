@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CLC",
+    "DBD",
+    "GCG"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "L": {
+      "item": "minecraft:lightning_rod"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "B": {
+      "item": "futuretech:advanced_battery"
+    },
+    "G": {
+      "item": "futuretech:gold_cable"
+    }
+  },
+  "result": {
+    "id": "futuretech:lightning_generator",
+    "count": 1
+  }
+}

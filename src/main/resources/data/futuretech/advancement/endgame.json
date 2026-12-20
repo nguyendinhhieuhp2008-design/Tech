@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "futuretech:void_reactor"
+    },
+    "title": {
+      "translate": "advancement.futuretech.endgame.title"
+    },
+    "description": {
+      "translate": "advancement.futuretech.endgame.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "futuretech:void_reactor"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "futuretech:high_tech"
+}

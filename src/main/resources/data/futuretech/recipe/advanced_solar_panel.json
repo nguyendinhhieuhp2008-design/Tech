@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GSG",
+    "SBS",
+    "GCG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "S": {
+      "item": "futuretech:basic_solar_panel"
+    },
+    "B": {
+      "item": "futuretech:advanced_battery"
+    },
+    "C": {
+      "item": "futuretech:gold_cable"
+    }
+  },
+  "result": {
+    "id": "futuretech:advanced_solar_panel",
+    "count": 1
+  }
+}

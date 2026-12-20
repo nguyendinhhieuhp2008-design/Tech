@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "futuretech:raw_uranium"
+  },
+  "result": {
+    "id": "futuretech:uranium_ingot"
+  },
+  "experience": 0.8,
+  "cookingtime": 200
+}

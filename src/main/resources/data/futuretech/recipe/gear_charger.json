@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DPD",
+    "GBG",
+    "QCQ"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "P": {
+      "item": "minecraft:heavy_weighted_pressure_plate"
+    },
+    "G": {
+      "item": "futuretech:gold_cable"
+    },
+    "B": {
+      "item": "futuretech:advanced_battery"
+    },
+    "Q": {
+      "item": "minecraft:gold_ingot"
+    },
+    "C": {
+      "item": "futuretech:battery_charger"
+    }
+  },
+  "result": {
+    "id": "futuretech:gear_charger",
+    "count": 1
+  }
+}
