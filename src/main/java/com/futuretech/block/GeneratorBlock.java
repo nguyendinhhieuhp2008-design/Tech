@@ -87,13 +87,13 @@ public class GeneratorBlock extends BaseEntityBlock {
     }
 
     @Override
-    public void fallOn(Level level, BlockPos pos, BlockState state, Entity entity, float fallDistance) {
+    public void fallOn(Level level, BlockState state, BlockPos pos, Entity entity, float fallDistance) {
         if (!level.isClientSide && type == GeneratorType.KINETIC && entity instanceof Player player) {
             if (level.getBlockEntity(pos) instanceof GeneratorBlockEntity be) {
                 be.onPlayerJump(player);
             }
         }
-        super.fallOn(level, pos, state, entity, fallDistance);
+        super.fallOn(level, state, pos, entity, fallDistance);
     }
 
     @Override

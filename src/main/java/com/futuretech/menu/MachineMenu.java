@@ -29,14 +29,14 @@ public class MachineMenu extends AbstractContainerMenu {
         this.blockEntity = be;
         this.data = data;
 
-        int inputAY = be.getType().isDualInput() ? 24 : 35;
+        int inputAY = be.getMachineType().isDualInput() ? 24 : 35;
         this.addSlot(new SlotItemHandler(be.getInventory(), MachineBlockEntity.SLOT_INPUT_A, 56, inputAY));
 
         this.addSlot(new SlotItemHandler(be.getInventory(), MachineBlockEntity.SLOT_INPUT_B, 56, 46) {
             @Override
-            public boolean isActive() { return be.getType().isDualInput(); }
+            public boolean isActive() { return be.getMachineType().isDualInput(); }
             @Override
-            public boolean mayPlace(ItemStack stack) { return be.getType().isDualInput(); }
+            public boolean mayPlace(ItemStack stack) { return be.getMachineType().isDualInput(); }
         });
 
         this.addSlot(new SlotItemHandler(be.getInventory(), MachineBlockEntity.SLOT_OUTPUT, 116, 35) {
@@ -76,7 +76,7 @@ public class MachineMenu extends AbstractContainerMenu {
     public MachineType getMachineType() {
         int idx = data.get(6);
         MachineType[] values = MachineType.values();
-        return (idx >= 0 && idx < values.length) ? values[idx] : blockEntity.getType();
+        return (idx >= 0 && idx < values.length) ? values[idx] : blockEntity.getMachineType();
     }
 
     @Override
@@ -89,7 +89,7 @@ public class MachineMenu extends AbstractContainerMenu {
             if (index < 3) {
                 if (!this.moveItemStackTo(stack, 3, 39, true)) return ItemStack.EMPTY;
             } else {
-                int endInput = blockEntity.getType().isDualInput() ? 2 : 1;
+                int endInput = blockEntity.getMachineType().isDualInput() ? 2 : 1;
                 if (!this.moveItemStackTo(stack, 0, endInput, false)) return ItemStack.EMPTY;
             }
             if (stack.isEmpty()) slot.set(ItemStack.EMPTY);

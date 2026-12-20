@@ -86,7 +86,7 @@ public class TechMeleeWeaponItem extends Item {
                         Vec3 push = e.position().subtract(player.position()).normalize().scale(1.8);
                         e.push(push.x, 0.6, push.z);
                     }
-                    level.playSound(null, player.blockPosition(), SoundEvents.GENERIC_EXPLODE,
+                    level.playSound(null, player.blockPosition(), SoundEvents.GENERIC_EXPLODE.value(),
                             SoundSource.PLAYERS, 0.6f, 1.6f);
                     player.getCooldowns().addCooldown(this, weaponType.getCooldownTicks());
                     return InteractionResultHolder.success(stack);

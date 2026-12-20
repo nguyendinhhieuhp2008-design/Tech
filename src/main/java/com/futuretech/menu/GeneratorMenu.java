@@ -31,9 +31,9 @@ public class GeneratorMenu extends AbstractContainerMenu {
 
         this.addSlot(new SlotItemHandler(be.getInventory(), 0, 80, 35) {
             @Override
-            public boolean isActive() { return be.getType().usesFuelSlot(); }
+            public boolean isActive() { return be.getGeneratorType().usesFuelSlot(); }
             @Override
-            public boolean mayPlace(ItemStack stack) { return be.getType().usesFuelSlot() && super.mayPlace(stack); }
+            public boolean mayPlace(ItemStack stack) { return be.getGeneratorType().usesFuelSlot() && super.mayPlace(stack); }
         });
 
         for (int row = 0; row < 3; row++) {
@@ -69,12 +69,12 @@ public class GeneratorMenu extends AbstractContainerMenu {
     public GeneratorType getGeneratorType() {
         int idx = data.get(8);
         GeneratorType[] values = GeneratorType.values();
-        return (idx >= 0 && idx < values.length) ? values[idx] : blockEntity.getType();
+        return (idx >= 0 && idx < values.length) ? values[idx] : blockEntity.getGeneratorType();
     }
 
     @Override
     public ItemStack quickMoveStack(Player player, int index) {
-        if (!blockEntity.getType().usesFuelSlot()) return ItemStack.EMPTY;
+        if (!blockEntity.getGeneratorType().usesFuelSlot()) return ItemStack.EMPTY;
         ItemStack copy = ItemStack.EMPTY;
         Slot slot = this.slots.get(index);
         if (slot.hasItem()) {

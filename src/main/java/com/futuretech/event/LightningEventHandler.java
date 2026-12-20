@@ -25,7 +25,7 @@ public class LightningEventHandler {
                 for (int dy = -3; dy <= 0; dy++) {
                     cursor.set(boltPos.getX() + dx, boltPos.getY() + dy, boltPos.getZ() + dz);
                     if (level.getBlockEntity(cursor) instanceof GeneratorBlockEntity be
-                            && be.getType() == GeneratorType.LIGHTNING) {
+                            && be.getGeneratorType() == GeneratorType.LIGHTNING) {
                         boolean hasRod = level.getBlockState(cursor.above()).is(Blocks.LIGHTNING_ROD);
                         be.onLightningStrike(hasRod);
                     }

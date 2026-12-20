@@ -51,7 +51,7 @@ public class FutureTech {
         event.registerBlockEntity(
                 Capabilities.ItemHandler.BLOCK,
                 ModBlockEntities.GENERATOR.get(),
-                (be, side) -> be.getType().usesFuelSlot() ? be.getInventory() : null
+                (be, side) -> be.getGeneratorType().usesFuelSlot() ? be.getInventory() : null
         );
 
         // May moc

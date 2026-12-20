@@ -103,7 +103,7 @@ public class GeneratorBlockEntity extends BlockEntity implements MenuProvider {
         };
     }
 
-    public GeneratorType getType() { return type; }
+    public GeneratorType getGeneratorType() { return type; }
     public ModEnergyStorage getEnergyStorage() { return energyStorage; }
     public ItemStackHandler getInventory() { return inventory; }
 

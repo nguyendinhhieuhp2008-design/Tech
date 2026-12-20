@@ -96,7 +96,7 @@ public class MachineBlockEntity extends BlockEntity implements MenuProvider {
         };
     }
 
-    public MachineType getType() { return type; }
+    public MachineType getMachineType() { return type; }
     public ModEnergyStorage getEnergyStorage() { return energyStorage; }
     public ItemStackHandler getInventory() { return inventory; }
 
