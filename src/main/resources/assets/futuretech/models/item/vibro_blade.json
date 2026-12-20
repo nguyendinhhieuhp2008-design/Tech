@@ -1,6 +1,15 @@
 {
-  "parent": "minecraft:item/handheld",
-  "textures": {
-    "layer0": "futuretech:item/vibro_blade"
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "futuretech:item/3d/vibro_blade"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "futuretech:item/vibro_blade"
+      }
+    }
   }
 }
