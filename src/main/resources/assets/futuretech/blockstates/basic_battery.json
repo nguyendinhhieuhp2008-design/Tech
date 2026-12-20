@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "futuretech:block/basic_battery"
+    }
+  }
+}
